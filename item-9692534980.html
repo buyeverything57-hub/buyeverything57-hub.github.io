@@ -59,12 +59,26 @@
   <div>
     <div class="name">아이실린 26키 투명 캐릭터 키캡 4컬러</div>
     <div class="price">13,520원<span class="stamp">11/22 20시 기준</span></div>
-    <a class="buy" href="https://link.coupang.com/a/iSYhsTFCQm" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기 →</a>
+    <a class="buy" href="https://link.coupang.com/a/iSYhsTFCQm" data-k="iSYhsTFCQm" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기 →</a>
   </div>
 </section>
 <p class="small">가격·재고는 11/22 20시 기준이에요. 쿠팡에서 수시로 바뀌니 구매 전에 꼭 확인하세요.</p>
 <p class="tags">#키캡 #키보드꾸미기 #데스크테리어 #쿠팡추천 #연말선물</p>
 </main>
 <footer>Buy everything · 영상은 각 브랜드·판매자 영상을 소개용으로 사용했어요</footer>
+<script>
+(function () {
+  var base = "https://abacus.jasoncameron.dev/hit/q7v2k9x4m1/";
+  function hit(k) { try { fetch(base + k, { mode: "no-cors", keepalive: true }); } catch (e) {} }
+  var r = document.referrer || "";
+  var src = /youtube|youtu\.be/.test(r) ? "youtube" : /google\./.test(r) ? "google" : /naver\./.test(r) ? "naver"
+    : /instagram|threads/.test(r) ? "meta" : /github\.io/.test(r) ? "inside" : r ? "other" : "none";
+  hit("view-item-9692534980"); hit("view-all"); hit("ref-" + src);
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a.buy");
+    if (a && a.dataset.k) { hit("click-" + a.dataset.k); hit("click-from-post"); hit("click-all"); }
+  }, true);
+})();
+</script>
 </body>
 </html>

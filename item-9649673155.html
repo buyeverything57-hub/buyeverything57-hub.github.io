@@ -57,12 +57,26 @@
   <div>
     <div class="name">디쿠 주방아트보드_최화정쇼 팬케잌, 1개</div>
     <div class="price">74,000원<span class="stamp">11/27 17시 기준</span></div>
-    <a class="buy" href="https://link.coupang.com/a/i05zULV8vI" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기 →</a>
+    <a class="buy" href="https://link.coupang.com/a/i05zULV8vI" data-k="i05zULV8vI" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기 →</a>
   </div>
 </section>
 <p class="small">가격·재고는 11/27 17시 기준이에요. 쿠팡에서 수시로 바뀌니 구매 전에 꼭 확인하세요.</p>
 <p class="tags">#쿠팡추천 #주방꿀템 #살림템 #진공포장기 #채칼</p>
 </main>
 <footer>Buy everything · 영상은 각 브랜드·판매자 영상을 소개용으로 사용했어요</footer>
+<script>
+(function () {
+  var base = "https://abacus.jasoncameron.dev/hit/q7v2k9x4m1/";
+  function hit(k) { try { fetch(base + k, { mode: "no-cors", keepalive: true }); } catch (e) {} }
+  var r = document.referrer || "";
+  var src = /youtube|youtu\.be/.test(r) ? "youtube" : /google\./.test(r) ? "google" : /naver\./.test(r) ? "naver"
+    : /instagram|threads/.test(r) ? "meta" : /github\.io/.test(r) ? "inside" : r ? "other" : "none";
+  hit("view-item-9649673155"); hit("view-all"); hit("ref-" + src);
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a.buy");
+    if (a && a.dataset.k) { hit("click-" + a.dataset.k); hit("click-from-post"); hit("click-all"); }
+  }, true);
+})();
+</script>
 </body>
 </html>
