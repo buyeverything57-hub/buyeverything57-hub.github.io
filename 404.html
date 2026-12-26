@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>쇼츠 속 쿠팡 꿀템</title>
+<script>
+// 주소 뒤에 제품번호만 붙여도 그 제품으로 간다 (…github.io/53)
+var m = /^\/(\d{1,4})\/?$/.exec(location.pathname);
+location.replace(m ? "/?n=" + m[1] : "/");
+</script>
+</head>
+<body><p><a href="/">쇼츠 속 쿠팡 꿀템으로 가기</a></p></body>
+</html>
