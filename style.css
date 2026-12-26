@@ -135,6 +135,44 @@ footer p{margin:0 0 6px}
 .lands ul{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
 .lands a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid #c9ced8;border-radius:22px;background:#fff;font-size:15px;text-decoration:none}
 .lands a[aria-current]{border-color:var(--ink);background:var(--ink);color:#fff;font-weight:700}
+/* 찾아보는 쪽: 나라별 콘센트, 보조배터리 계산기 */
+.tool h2{margin-top:26px;font-size:19px}
+.tool main>p{margin:8px 0 0}
+.tool em{padding:2px 8px;border-radius:6px;font-size:13px;font-style:normal;font-weight:700;white-space:nowrap}
+.tool em.ok{background:#dff2e9;color:var(--ok)}
+.tool em.no{background:#fbe4e1;color:var(--no)}
+.tool em.mid{background:#fff1b8;color:#5c4700}
+.seek{padding:16px;border-radius:18px;background:var(--ink);color:#fff}
+.seek label{display:block;font-size:18px;font-weight:800}
+.seek input{width:100%;min-height:52px;margin-top:10px;padding:0 14px;border:0;border-radius:12px;background:#fff;color:var(--ink);font-size:18px;font-weight:700}
+.seek input::placeholder{color:#8a91a0;font-weight:500}
+.seek p{margin:12px 0 0;line-height:1.55}
+.seek p b{color:var(--go)}
+.calc{position:relative}
+.calc input{padding-right:70px;font-size:24px}
+.calc span{position:absolute;right:16px;bottom:13px;color:var(--sub);font-weight:700}
+.lands3{margin:14px 0 0;padding:0;list-style:none;color:var(--sub);font-size:14px;line-height:1.55}
+.lands3 li+li{margin-top:8px}
+.shop .mini{margin:14px 0 0;background:#fff}
+.plugs{margin:16px 0 0;padding:0 14px;border:1px solid var(--line);border-radius:18px;background:#fff;list-style:none}
+.plugs>li{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:12px 0}
+.plugs>li+li{border-top:1px solid var(--line)}
+.plugs .info{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
+.plugs .info b{font-size:17px}
+.plugs .info span{flex-basis:100%;color:var(--sub);font-size:14px}
+.plugs .info a{display:inline-flex;align-items:center;min-height:36px;font-size:14px}
+.pics{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;max-width:132px}
+.pics figure{margin:0;text-align:center}
+.pics svg{display:block}
+.pics figcaption{margin-top:2px;color:var(--sub);font-size:12px}
+.rules{margin:10px 0 0;padding-left:22px}
+.rules li+li{margin-top:8px}
+.wh{width:100%;margin-top:10px;border:1px solid var(--line);border-radius:14px;border-spacing:0;background:#fff;overflow:hidden}
+.wh th,.wh td{padding:10px 12px;text-align:left;font-weight:400}
+.wh thead th{color:var(--sub);font-size:13px}
+.wh tbody th{font-weight:700}
+.wh tbody tr>*{border-top:1px solid var(--line)}
+.look{display:inline-flex;align-items:center;min-height:40px;margin:-6px 0 10px 40px;font-size:14px}
 .reset{min-height:44px;margin-top:20px;padding:0;border:0;background:none;color:var(--sub);text-decoration:underline}
 .src{margin:18px 0 0;padding-left:18px;color:var(--sub);font-size:13px;line-height:1.6}
 @media (prefers-reduced-motion:no-preference){.sheet:target .panel{animation:up .22s cubic-bezier(.2,.8,.3,1)}@keyframes up{from{transform:translateY(40px);opacity:.4}}}
