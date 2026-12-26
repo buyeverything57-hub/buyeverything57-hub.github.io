@@ -8,9 +8,9 @@
 <link rel="canonical" href="https://buyeverything57-hub.github.io/travel.html">
 <meta property="og:type" content="article">
 <meta property="og:title" content="해외여행 준비물 체크리스트">
-<meta property="og:description" content="누르면서 챙겨요. 나라별 콘센트 모양과 입국 신고까지">
+<meta property="og:description" content="누르면서 챙기는 해외여행 준비물. 보조배터리 개수, 액체 100ml, 나라별 콘센트 모양과 온라인 입국 신고까지 한 번에 확인하세요.">
 <meta property="og:image" content="https://buyeverything57-hub.github.io/og-travel.png">
-<link rel="stylesheet" href="style.css?v=398b30e4">
+<link rel="stylesheet" href="style.css?v=2938dd40">
 </head>
 <body>
 <p class="ad"><b>광고</b>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
@@ -26,7 +26,9 @@
   <select id="c"><option value="">나라 고르기</option><option>일본</option><option>베트남</option><option>태국</option><option>대만</option><option>필리핀</option><option>홍콩</option><option>마카오</option><option>싱가포르</option><option>말레이시아</option><option>인도네시아(발리)</option><option>중국</option><option>미국</option><option>괌</option><option>프랑스</option><option>이탈리아</option><option>스페인</option><option>독일</option><option>스위스</option><option>영국</option><option>튀르키예</option><option>호주</option></select>
   <dl id="info" hidden>
     <dt>콘센트</dt><dd id="plug"></dd>
-    <dt>출발 전에 할 일</dt><dd><span id="entry"></span> <a id="site" target="_blank" rel="noopener"></a></dd>
+    <dt>출발 전에 할 일</dt><dd><span id="entry"></span> <a id="site" href="" target="_blank" rel="noopener"></a></dd>
+    <dt>시차</dt><dd id="tz"></dd>
+    <dt>돈</dt><dd id="cur"></dd>
   </dl>
   <p id="hint">나라를 고르면 콘센트 모양과 온라인 입국 신고를 알려 드려요.</p>
 </section>
@@ -90,6 +92,32 @@
 <li><label class="ck"><input type="checkbox" id="food"><span><b>고기, 소시지, 생과일은 빼기</b><span>대부분 들여올 수 없어요.</span></span></label></li>
 </ul></fieldset>
 <button class="reset" id="reset" type="button">체크 모두 지우기</button>
+<nav class="lands" aria-label="나라별 준비물">
+  <h2>나라별 준비물</h2>
+  <ul>
+    <li><a href="travel-japan.html">일본</a></li>
+    <li><a href="travel-vietnam.html">베트남</a></li>
+    <li><a href="travel-thailand.html">태국</a></li>
+    <li><a href="travel-taiwan.html">대만</a></li>
+    <li><a href="travel-philippines.html">필리핀</a></li>
+    <li><a href="travel-hongkong.html">홍콩</a></li>
+    <li><a href="travel-macau.html">마카오</a></li>
+    <li><a href="travel-singapore.html">싱가포르</a></li>
+    <li><a href="travel-malaysia.html">말레이시아</a></li>
+    <li><a href="travel-bali.html">인도네시아(발리)</a></li>
+    <li><a href="travel-china.html">중국</a></li>
+    <li><a href="travel-usa.html">미국</a></li>
+    <li><a href="travel-guam.html">괌</a></li>
+    <li><a href="travel-france.html">프랑스</a></li>
+    <li><a href="travel-italy.html">이탈리아</a></li>
+    <li><a href="travel-spain.html">스페인</a></li>
+    <li><a href="travel-germany.html">독일</a></li>
+    <li><a href="travel-switzerland.html">스위스</a></li>
+    <li><a href="travel-uk.html">영국</a></li>
+    <li><a href="travel-turkiye.html">튀르키예</a></li>
+    <li><a href="travel-australia.html">호주</a></li>
+  </ul>
+</nav>
 </main>
 <footer>
   <p>2026년 12월 25일에 확인한 내용이에요. 규정은 바뀔 수 있으니 출발 전에 항공사와 공식 안내를 한 번 더 확인하세요.</p>
@@ -121,7 +149,7 @@
 </script>
 <script>
 (function () {
-  var C = {"일본": {"p": "11자 모양(A형)이라 어댑터가 필요해요. 전압이 100V예요. 충전기에 '100-240V'라고 적혀 있으면 그대로 써도 돼요.", "e": "Visit Japan Web에 미리 등록하면 입국 심사와 세관 신고를 QR코드로 할 수 있어요.", "u": "https://services.digital.go.jp/ko/visit-japan-web/", "l": "Visit Japan Web 공식 사이트"}, "베트남": {"p": "모양이 섞여 있어요(A·B·C형). 한국 플러그가 맞는 곳도 있지만 어댑터가 있으면 안심이에요. 전압은 한국과 비슷해요.", "e": "여권이 6개월 넘게 남아 있어야 해요. 공항에 따라 온라인 사전 입국 신고를 받으니 항공사 안내도 확인하세요.", "u": "https://www.0404.go.kr", "l": "외교부 해외안전여행"}, "태국": {"p": "모양이 섞여 있어요(A·B·C·O형). 한국 플러그가 맞는 곳도 있지만 어댑터가 있으면 안심이에요. 전압은 한국과 비슷해요.", "e": "온라인 입국 카드(TDAC)를 꼭 내야 해요. 도착 3일 전부터 쓸 수 있고 무료예요.", "u": "https://tdac.immigration.go.th", "l": "TDAC 공식 사이트"}, "대만": {"p": "11자 모양(A형)이라 어댑터가 필요해요. 전압이 110V예요. 충전기에 '100-240V'라고 적혀 있으면 그대로 써도 돼요.", "e": "온라인 입국 카드(TWAC)를 꼭 내야 해요. 종이 카드는 없어졌어요. 도착 3일 전부터 쓸 수 있고 무료예요.", "u": "https://twac.immigration.gov.tw", "l": "TWAC 공식 사이트"}, "필리핀": {"p": "11자 모양(A형)과 둥근 모양(C형)이 섞여 있어요. 어댑터가 있으면 안심이에요. 전압은 한국과 비슷해요.", "e": "eTravel 등록을 꼭 해야 해요. 도착 72시간 전부터 할 수 있고 무료예요.", "u": "https://etravel.gov.ph", "l": "eTravel 공식 사이트"}, "홍콩": {"p": "네모난 구멍 3개(G형)라 어댑터가 필요해요. 전압은 한국과 비슷해요.", "e": "입국 조건은 바뀔 수 있어요. 출발 전에 외교부 안내에서 홍콩을 찾아 보세요.", "u": "https://www.0404.go.kr", "l": "외교부 해외안전여행"}, "마카오": {"p": "네모난 구멍 3개(G형)라 어댑터가 필요해요. 전압은 한국과 비슷해요.", "e": "입국 조건은 바뀔 수 있어요. 출발 전에 외교부 안내에서 마카오를 찾아 보세요.", "u": "https://www.0404.go.kr", "l": "외교부 해외안전여행"}, "싱가포르": {"p": "네모난 구멍 3개(G형)라 어댑터가 필요해요. 전압은 한국과 비슷해요.", "e": "온라인 입국 카드(SG Arrival Card)를 꼭 내야 해요. 도착 3일 전부터 쓸 수 있고 무료예요.", "u": "https://eservices.ica.gov.sg/sgarrivalcard/", "l": "SG Arrival Card 공식 사이트"}, "말레이시아": {"p": "네모난 구멍 3개(G형)라 어댑터가 필요해요. 전압은 한국과 비슷해요.", "e": "온라인 입국 카드(MDAC)를 내야 해요. 도착 3일 전부터 쓸 수 있고 무료예요.", "u": "https://imigresen-online.imi.gov.my/mdac/main", "l": "MDAC 공식 사이트"}, "인도네시아(발리)": {"p": "한국과 같은 둥근 모양이라 대부분 그대로 꽂혀요. 전압도 비슷해요.", "e": "All Indonesia에서 온라인 입국 신고를 해요. 도착 3일 전부터 쓸 수 있고 무료예요. 비자는 따로 확인하세요.", "u": "https://allindonesia.imigrasi.go.id", "l": "All Indonesia 공식 사이트"}, "중국": {"p": "11자 모양(A형)과 구멍 3개(I형)예요. 어댑터가 필요해요. 전압은 한국과 비슷해요.", "e": "무비자 기간과 조건이 자주 바뀌어요. 출발 전에 외교부 안내에서 중국을 찾아 보세요.", "u": "https://www.0404.go.kr", "l": "외교부 해외안전여행"}, "미국": {"p": "11자 모양(A·B형)이라 어댑터가 필요해요. 전압이 120V예요. 충전기에 '100-240V'라고 적혀 있으면 그대로 써도 돼요.", "e": "ESTA(전자여행허가)를 미리 받아야 해요. 대행 사이트 말고 미국 정부 사이트에서 신청하세요.", "u": "https://esta.cbp.dhs.gov", "l": "ESTA 공식 사이트"}, "괌": {"p": "11자 모양(A·B형)이라 어댑터가 필요해요. 전압이 110V예요. 충전기에 '100-240V'라고 적혀 있으면 그대로 써도 돼요.", "e": "미국 본토와 입국 조건이 달라요. 출발 전에 외교부 안내에서 괌을 찾아 보세요.", "u": "https://www.0404.go.kr", "l": "외교부 해외안전여행"}, "프랑스": {"p": "둥근 모양(C·E형)이에요. 핀이 2개인 작은 충전기는 대부분 그대로 꽂혀요. 전압도 한국과 비슷해요.", "e": "유럽 여행 허가(ETIAS)가 시작됐는지 출발 전에 확인하세요.", "u": "https://travel-europe.europa.eu/etias_en", "l": "ETIAS 공식 사이트"}, "이탈리아": {"p": "둥근 모양(C·F형)이라 작은 충전기는 대부분 그대로 꽂혀요. 구멍 3개가 나란한 곳(L형)도 있어요.", "e": "유럽 여행 허가(ETIAS)가 시작됐는지 출발 전에 확인하세요.", "u": "https://travel-europe.europa.eu/etias_en", "l": "ETIAS 공식 사이트"}, "스페인": {"p": "한국과 같은 둥근 모양(C·F형)이라 대부분 그대로 꽂혀요. 전압도 비슷해요.", "e": "유럽 여행 허가(ETIAS)가 시작됐는지 출발 전에 확인하세요.", "u": "https://travel-europe.europa.eu/etias_en", "l": "ETIAS 공식 사이트"}, "독일": {"p": "한국과 같은 둥근 모양(C·F형)이라 대부분 그대로 꽂혀요. 전압도 비슷해요.", "e": "유럽 여행 허가(ETIAS)가 시작됐는지 출발 전에 확인하세요.", "u": "https://travel-europe.europa.eu/etias_en", "l": "ETIAS 공식 사이트"}, "스위스": {"p": "둥근 모양(C형)과 구멍이 작은 J형이 섞여 있어요. 어댑터가 있으면 안심이에요.", "e": "유럽 여행 허가(ETIAS)가 시작됐는지 출발 전에 확인하세요.", "u": "https://travel-europe.europa.eu/etias_en", "l": "ETIAS 공식 사이트"}, "영국": {"p": "네모난 구멍 3개(G형)라 어댑터가 필요해요. 전압은 한국과 비슷해요.", "e": "ETA(전자여행허가)가 필요해요. 대행 사이트 말고 영국 정부 사이트에서 신청하세요.", "u": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta", "l": "영국 정부 ETA 안내"}, "튀르키예": {"p": "한국과 같은 둥근 모양(C·F형)이라 대부분 그대로 꽂혀요. 전압도 비슷해요.", "e": "입국 조건은 바뀔 수 있어요. 출발 전에 외교부 안내에서 튀르키예를 찾아 보세요.", "u": "https://www.0404.go.kr", "l": "외교부 해외안전여행"}, "호주": {"p": "비스듬한 구멍(I형)이라 어댑터가 필요해요. 전압은 한국과 비슷해요.", "e": "ETA(전자여행허가)가 필요해요. 공식 앱 Australian ETA로 신청해요.", "u": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601", "l": "호주 정부 ETA 안내"}}, KEY = "trip-check-1", d = document, st = {};
+  var C = {"일본": {"p": "11자 모양(A형)이라 어댑터가 필요해요. 전압이 100V예요. 충전기에 '100-240V'라고 적혀 있으면 그대로 써도 돼요.", "e": "Visit Japan Web에 미리 등록하면 입국 심사와 세관 신고를 QR코드로 할 수 있어요.", "u": "https://services.digital.go.jp/ko/visit-japan-web/", "l": "Visit Japan Web 공식 사이트", "s": "japan", "t": "한국과 같아요.", "m": "엔(JPY)을 써요."}, "베트남": {"p": "모양이 섞여 있어요(A·B·C형). 한국 플러그가 맞는 곳도 있지만 어댑터가 있으면 안심이에요. 전압은 한국과 비슷해요.", "e": "여권이 6개월 넘게 남아 있어야 해요. 공항에 따라 온라인 사전 입국 신고를 받으니 항공사 안내도 확인하세요.", "u": "https://www.0404.go.kr", "l": "외교부 해외안전여행", "s": "vietnam", "t": "한국보다 2시간 느려요.", "m": "동(VND)을 써요."}, "태국": {"p": "모양이 섞여 있어요(A·B·C·O형). 한국 플러그가 맞는 곳도 있지만 어댑터가 있으면 안심이에요. 전압은 한국과 비슷해요.", "e": "온라인 입국 카드(TDAC)를 꼭 내야 해요. 도착 3일 전부터 쓸 수 있고 무료예요.", "u": "https://tdac.immigration.go.th", "l": "TDAC 공식 사이트", "s": "thailand", "t": "한국보다 2시간 느려요.", "m": "바트(THB)를 써요."}, "대만": {"p": "11자 모양(A형)이라 어댑터가 필요해요. 전압이 110V예요. 충전기에 '100-240V'라고 적혀 있으면 그대로 써도 돼요.", "e": "온라인 입국 카드(TWAC)를 꼭 내야 해요. 종이 카드는 없어졌어요. 도착 3일 전부터 쓸 수 있고 무료예요.", "u": "https://twac.immigration.gov.tw", "l": "TWAC 공식 사이트", "s": "taiwan", "t": "한국보다 1시간 느려요.", "m": "대만 달러(TWD)를 써요."}, "필리핀": {"p": "11자 모양(A형)과 둥근 모양(C형)이 섞여 있어요. 어댑터가 있으면 안심이에요. 전압은 한국과 비슷해요.", "e": "eTravel 등록을 꼭 해야 해요. 도착 72시간 전부터 할 수 있고 무료예요.", "u": "https://etravel.gov.ph", "l": "eTravel 공식 사이트", "s": "philippines", "t": "한국보다 1시간 느려요.", "m": "페소(PHP)를 써요."}, "홍콩": {"p": "네모난 구멍 3개(G형)라 어댑터가 필요해요. 전압은 한국과 비슷해요.", "e": "입국 조건은 바뀔 수 있어요. 출발 전에 외교부 안내에서 홍콩을 찾아 보세요.", "u": "https://www.0404.go.kr", "l": "외교부 해외안전여행", "s": "hongkong", "t": "한국보다 1시간 느려요.", "m": "홍콩 달러(HKD)를 써요."}, "마카오": {"p": "네모난 구멍 3개(G형)라 어댑터가 필요해요. 전압은 한국과 비슷해요.", "e": "입국 조건은 바뀔 수 있어요. 출발 전에 외교부 안내에서 마카오를 찾아 보세요.", "u": "https://www.0404.go.kr", "l": "외교부 해외안전여행", "s": "macau", "t": "한국보다 1시간 느려요.", "m": "파타카(MOP)를 써요. 홍콩 달러를 받는 곳도 많아요."}, "싱가포르": {"p": "네모난 구멍 3개(G형)라 어댑터가 필요해요. 전압은 한국과 비슷해요.", "e": "온라인 입국 카드(SG Arrival Card)를 꼭 내야 해요. 도착 3일 전부터 쓸 수 있고 무료예요.", "u": "https://eservices.ica.gov.sg/sgarrivalcard/", "l": "SG Arrival Card 공식 사이트", "s": "singapore", "t": "한국보다 1시간 느려요.", "m": "싱가포르 달러(SGD)를 써요."}, "말레이시아": {"p": "네모난 구멍 3개(G형)라 어댑터가 필요해요. 전압은 한국과 비슷해요.", "e": "온라인 입국 카드(MDAC)를 내야 해요. 도착 3일 전부터 쓸 수 있고 무료예요.", "u": "https://imigresen-online.imi.gov.my/mdac/main", "l": "MDAC 공식 사이트", "s": "malaysia", "t": "한국보다 1시간 느려요.", "m": "링깃(MYR)을 써요."}, "인도네시아(발리)": {"p": "한국과 같은 둥근 모양이라 대부분 그대로 꽂혀요. 전압도 비슷해요.", "e": "All Indonesia에서 온라인 입국 신고를 해요. 도착 3일 전부터 쓸 수 있고 무료예요. 비자는 따로 확인하세요.", "u": "https://allindonesia.imigrasi.go.id", "l": "All Indonesia 공식 사이트", "s": "bali", "t": "발리는 한국보다 1시간 느려요.", "m": "루피아(IDR)를 써요."}, "중국": {"p": "11자 모양(A형)과 구멍 3개(I형)예요. 어댑터가 필요해요. 전압은 한국과 비슷해요.", "e": "무비자 기간과 조건이 자주 바뀌어요. 출발 전에 외교부 안내에서 중국을 찾아 보세요.", "u": "https://www.0404.go.kr", "l": "외교부 해외안전여행", "s": "china", "t": "한국보다 1시간 느려요.", "m": "위안(CNY)을 써요. 가게에서 QR 결제를 많이 써서, 알리페이나 위챗페이에 카드를 미리 등록해 두면 편해요."}, "미국": {"p": "11자 모양(A·B형)이라 어댑터가 필요해요. 전압이 120V예요. 충전기에 '100-240V'라고 적혀 있으면 그대로 써도 돼요.", "e": "ESTA(전자여행허가)를 미리 받아야 해요. 대행 사이트 말고 미국 정부 사이트에서 신청하세요.", "u": "https://esta.cbp.dhs.gov", "l": "ESTA 공식 사이트", "s": "usa", "t": "한국보다 뉴욕은 14시간, 로스앤젤레스는 17시간 느려요. 서머타임 때는 1시간씩 줄어요.", "m": "달러(USD)를 써요."}, "괌": {"p": "11자 모양(A·B형)이라 어댑터가 필요해요. 전압이 110V예요. 충전기에 '100-240V'라고 적혀 있으면 그대로 써도 돼요.", "e": "미국 본토와 입국 조건이 달라요. 출발 전에 외교부 안내에서 괌을 찾아 보세요.", "u": "https://www.0404.go.kr", "l": "외교부 해외안전여행", "s": "guam", "t": "한국보다 1시간 빨라요.", "m": "달러(USD)를 써요."}, "프랑스": {"p": "둥근 모양(C·E형)이에요. 핀이 2개인 작은 충전기는 대부분 그대로 꽂혀요. 전압도 한국과 비슷해요.", "e": "유럽 여행 허가(ETIAS)가 시작됐는지 출발 전에 확인하세요.", "u": "https://travel-europe.europa.eu/etias_en", "l": "ETIAS 공식 사이트", "s": "france", "t": "한국보다 8시간 느려요. 서머타임 때는 7시간이에요.", "m": "유로(EUR)를 써요."}, "이탈리아": {"p": "둥근 모양(C·F형)이라 작은 충전기는 대부분 그대로 꽂혀요. 구멍 3개가 나란한 곳(L형)도 있어요.", "e": "유럽 여행 허가(ETIAS)가 시작됐는지 출발 전에 확인하세요.", "u": "https://travel-europe.europa.eu/etias_en", "l": "ETIAS 공식 사이트", "s": "italy", "t": "한국보다 8시간 느려요. 서머타임 때는 7시간이에요.", "m": "유로(EUR)를 써요."}, "스페인": {"p": "한국과 같은 둥근 모양(C·F형)이라 대부분 그대로 꽂혀요. 전압도 비슷해요.", "e": "유럽 여행 허가(ETIAS)가 시작됐는지 출발 전에 확인하세요.", "u": "https://travel-europe.europa.eu/etias_en", "l": "ETIAS 공식 사이트", "s": "spain", "t": "한국보다 8시간 느려요. 서머타임 때는 7시간이에요.", "m": "유로(EUR)를 써요."}, "독일": {"p": "한국과 같은 둥근 모양(C·F형)이라 대부분 그대로 꽂혀요. 전압도 비슷해요.", "e": "유럽 여행 허가(ETIAS)가 시작됐는지 출발 전에 확인하세요.", "u": "https://travel-europe.europa.eu/etias_en", "l": "ETIAS 공식 사이트", "s": "germany", "t": "한국보다 8시간 느려요. 서머타임 때는 7시간이에요.", "m": "유로(EUR)를 써요."}, "스위스": {"p": "둥근 모양(C형)과 구멍이 작은 J형이 섞여 있어요. 어댑터가 있으면 안심이에요.", "e": "유럽 여행 허가(ETIAS)가 시작됐는지 출발 전에 확인하세요.", "u": "https://travel-europe.europa.eu/etias_en", "l": "ETIAS 공식 사이트", "s": "switzerland", "t": "한국보다 8시간 느려요. 서머타임 때는 7시간이에요.", "m": "스위스 프랑(CHF)을 써요. 유로를 쓰는 나라가 아니에요."}, "영국": {"p": "네모난 구멍 3개(G형)라 어댑터가 필요해요. 전압은 한국과 비슷해요.", "e": "ETA(전자여행허가)가 필요해요. 대행 사이트 말고 영국 정부 사이트에서 신청하세요.", "u": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta", "l": "영국 정부 ETA 안내", "s": "uk", "t": "한국보다 9시간 느려요. 서머타임 때는 8시간이에요.", "m": "파운드(GBP)를 써요."}, "튀르키예": {"p": "한국과 같은 둥근 모양(C·F형)이라 대부분 그대로 꽂혀요. 전압도 비슷해요.", "e": "입국 조건은 바뀔 수 있어요. 출발 전에 외교부 안내에서 튀르키예를 찾아 보세요.", "u": "https://www.0404.go.kr", "l": "외교부 해외안전여행", "s": "turkiye", "t": "한국보다 6시간 느려요.", "m": "리라(TRY)를 써요."}, "호주": {"p": "비스듬한 구멍(I형)이라 어댑터가 필요해요. 전압은 한국과 비슷해요.", "e": "ETA(전자여행허가)가 필요해요. 공식 앱 Australian ETA로 신청해요.", "u": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601", "l": "호주 정부 ETA 안내", "s": "australia", "t": "시드니·멜버른은 한국보다 1시간 빨라요. 서머타임 때(10월~4월)는 2시간 빨라요.", "m": "호주 달러(AUD)를 써요."}}, KEY = "trip-check-1", d = document, st = {};
   try { st = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
   st.on = st.on || {};
   var boxes = [].slice.call(d.querySelectorAll(".ck input")), sel = d.getElementById("c"), share = d.getElementById("share");
@@ -137,12 +165,16 @@
     if (!c) return;
     d.getElementById("plug").textContent = c.p;
     d.getElementById("entry").textContent = c.e;
+    d.getElementById("tz").textContent = c.t;
+    d.getElementById("cur").textContent = c.m;
     var a = d.getElementById("site"); a.href = c.u; a.textContent = c.l;
   }
   boxes.forEach(function (b) {
     b.checked = !!st.on[b.id];
     b.addEventListener("change", function () { if (b.checked) st.on[b.id] = 1; else delete st.on[b.id]; save(); count(); });
   });
+  var PRE = "";
+  if (PRE) st.c = PRE;
   if (st.c && C[st.c]) sel.value = st.c;
   sel.addEventListener("change", function () { st.c = sel.value; save(); where(); if (window.hit) hit("travel-country"); });
   d.getElementById("reset").addEventListener("click", function () {
@@ -150,7 +182,7 @@
     st.on = {}; boxes.forEach(function (b) { b.checked = false; }); save(); count(); scrollTo(0, 0);
   });
   share.addEventListener("click", function () {
-    var x = { title: "해외여행 준비물 체크리스트", url: "https://buyeverything57-hub.github.io/travel.html" };
+    var x = { title: d.querySelector("h1").textContent, url: "https://buyeverything57-hub.github.io/travel.html" };
     if (window.hit) hit("travel-share");
     if (navigator.share) { navigator.share(x).catch(function () {}); return; }
     navigator.clipboard.writeText(x.url).then(function () { share.textContent = "주소를 복사했어요"; }, function () { prompt("이 주소를 복사하세요", x.url); });
