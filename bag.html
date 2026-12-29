@@ -121,13 +121,14 @@
   ids.forEach(function (i) { document.getElementById(i).addEventListener("input", run); });
   var got = (location.search.match(/s=([0-9.]+)[-x]([0-9.]+)[-x]([0-9.]+)/) || []).slice(1);   // bag.html?s=55-36-23 → 크기를 채워서 연다
   if (got.length) { got.forEach(function (v, i) { document.getElementById(ids[i]).value = v; }); run(); }
+  window.found = function () { var s = [num("a"), num("b"), num("c")]; return s[0] && s[1] && s[2] ? "?s=" + s.join("-") : ""; };
 })();
 </script>
 <script>
 (function () {
   var b = document.getElementById("send"), said = b.textContent;
   b.addEventListener("click", function () {
-    var link = document.querySelector("link[rel=canonical]").href, data = { title: document.querySelector("h1").textContent, url: link };
+    var link = document.querySelector("link[rel=canonical]").href + (window.found ? found() : ""), data = { title: document.querySelector("h1").textContent, url: link };
     if (window.hit) hit("share");
     if (navigator.share) { navigator.share(data).catch(function () {}); return; }
     navigator.clipboard.writeText(link).then(function () { b.textContent = "주소를 복사했어요"; setTimeout(function () { b.textContent = said; }, 2000); });

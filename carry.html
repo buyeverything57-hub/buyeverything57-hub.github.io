@@ -185,13 +185,14 @@
   q.addEventListener("input", run);
   var asked = new URLSearchParams(location.search).get("q");
   if (asked) { q.value = asked; run(); }
+  window.found = function () { return q.value.trim() ? "?q=" + encodeURIComponent(q.value.trim()) : ""; };   // 보내기: 찾은 답이 그대로 열리는 주소
 })();
 </script>
 <script>
 (function () {
   var b = document.getElementById("send"), said = b.textContent;
   b.addEventListener("click", function () {
-    var link = document.querySelector("link[rel=canonical]").href, data = { title: document.querySelector("h1").textContent, url: link };
+    var link = document.querySelector("link[rel=canonical]").href + (window.found ? found() : ""), data = { title: document.querySelector("h1").textContent, url: link };
     if (window.hit) hit("share");
     if (navigator.share) { navigator.share(data).catch(function () {}); return; }
     navigator.clipboard.writeText(link).then(function () { b.textContent = "주소를 복사했어요"; setTimeout(function () { b.textContent = said; }, 2000); });
