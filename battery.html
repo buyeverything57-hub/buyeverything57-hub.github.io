@@ -10,7 +10,7 @@
 <meta property="og:title" content="보조배터리 기내 반입 계산기">
 <meta property="og:description" content="mAh를 넣으면 Wh로 바꿔서 비행기에 가져갈 수 있는지 알려 드려요. 2026년 4월부터 한 사람에 2개, 하나에 160Wh까지예요.">
 <meta property="og:image" content="https://buyeverything57-hub.github.io/og-travel.png">
-<link rel="stylesheet" href="style.css?v=da02de31">
+<link rel="stylesheet" href="style.css?v=fa68de3f">
 </head>
 <body>
 <p class="ad"><b>광고</b>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
@@ -46,6 +46,7 @@
 <h2>같이 챙기면 좋은 것</h2>
 <p>기내에서 보조배터리를 못 쓰니, 타기 전에 공항에서 휴대폰을 가득 채워 두세요. 나라마다 콘센트 모양이 달라요. <a href="plug.html">가는 나라의 콘센트 모양 보기</a></p>
 <div class="shop"><a class="buy mini" href="https://link.coupang.com/a/jpDr58BLdQ" data-k="jpDr58BLdQ" target="_blank" rel="sponsored nofollow noopener"><img src="https://t2a.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/image_audit/prod/920033d9-e148-4d27-93dd-198e355ed7c3_fixing_v2.png" alt="" width="52" height="52" loading="lazy" referrerpolicy="no-referrer"><span>에너자이저 해외여행용 GaN PD45W 멀티어댑터<small>광고 · 쿠팡 파트너스</small></span><u>보기</u></a></div>
+<button class="send" id="send" type="button">같이 가는 사람에게 보내기</button>
 <nav class="lands" aria-label="같이 보면 좋은 쪽">
   <h2>같이 보면 좋은 것</h2>
   <ul>
@@ -93,6 +94,17 @@
       : wh > 100 ? "약 <b>" + wh + "Wh</b>예요. 160Wh 이하라서 2개까지 들고 탈 수 있어요. 100Wh가 넘으니 <b>항공사에 먼저 물어보세요.</b>"
       : "약 <b>" + wh + "Wh</b>예요. <b>2개까지 들고 탈 수 있어요.</b> 부치는 짐에는 넣지 마세요.";
     if (!told && window.hit) { told = true; hit("battery-calc"); }
+  });
+})();
+</script>
+<script>
+(function () {
+  var b = document.getElementById("send"), said = b.textContent;
+  b.addEventListener("click", function () {
+    var link = document.querySelector("link[rel=canonical]").href, data = { title: document.querySelector("h1").textContent, url: link };
+    if (window.hit) hit("share");
+    if (navigator.share) { navigator.share(data).catch(function () {}); return; }
+    navigator.clipboard.writeText(link).then(function () { b.textContent = "주소를 복사했어요"; setTimeout(function () { b.textContent = said; }, 2000); });
   });
 })();
 </script>

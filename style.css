@@ -190,3 +190,4 @@ footer p{margin:0 0 6px}
 .dims span{margin-top:10px;font-weight:700}
 .carry .v{margin-left:6px;font-size:14px}
 .carry .v[hidden]{display:none}
+.send{display:block;width:100%;min-height:52px;margin:26px 0 0;border:0;border-radius:14px;background:var(--go);color:var(--ink);font-size:17px;font-weight:800}
