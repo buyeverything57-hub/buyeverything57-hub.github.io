@@ -176,3 +176,12 @@ footer p{margin:0 0 6px}
 .reset{min-height:44px;margin-top:20px;padding:0;border:0;background:none;color:var(--sub);text-decoration:underline}
 .src{margin:18px 0 0;padding-left:18px;color:var(--sub);font-size:13px;line-height:1.6}
 @media (prefers-reduced-motion:no-preference){.sheet:target .panel{animation:up .22s cubic-bezier(.2,.8,.3,1)}@keyframes up{from{transform:translateY(40px);opacity:.4}}}
+
+/* 기내 반입 검색 */
+.carry{margin:10px 0 0;padding:0;list-style:none}
+.carry li{padding:13px 14px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.carry li+li{margin-top:8px}
+.carry h3{margin:0;font-size:17px;line-height:1.35}
+.carry p{margin:6px 0 0;color:var(--sub);font-size:15px}
+.carry .oxs{display:flex;flex-wrap:wrap;gap:6px 16px;color:var(--ink)}
+.carry p:empty{display:none}
