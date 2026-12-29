@@ -145,12 +145,16 @@
 <script>
 (function () {
   var q = document.getElementById("q"), rows = [].slice.call(document.querySelectorAll("#plugs>li")), told = false;
-  q.addEventListener("input", function () {
+  function run() {
     var w = q.value.replace(/\s+/g, "").toLowerCase(), n = 0;
     rows.forEach(function (r) { var on = !w || r.dataset.q.replace(/\s+/g, "").toLowerCase().indexOf(w) >= 0; r.hidden = !on; n += on; });
     document.getElementById("none").hidden = n > 0;
     if (w && !told && window.hit) { told = true; hit("plug-search"); }
-  });
+  }
+  q.addEventListener("input", run);
+  var asked = new URLSearchParams(location.search).get("q");      // plug.html?q=홍콩 → 그 나라만 펼쳐서 연다
+  if (asked) { q.value = asked; run(); }
+  window.found = function () { return q.value.trim() ? "?q=" + encodeURIComponent(q.value.trim()) : ""; };
 })();
 </script>
 <script>
