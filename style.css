@@ -59,6 +59,32 @@ h2{margin:0;font-size:20px;line-height:1.35;font-weight:800;letter-spacing:-.01e
 .cl b{display:block;font-size:17px;line-height:1.35}
 .cl span span{display:block;margin-top:2px;color:var(--sub);font-size:14px;line-height:1.45}
 .cl svg{flex:none}
+.cl i b{font-size:26px;line-height:1;font-weight:800;font-style:normal}
+.cl>span{flex:1}
+
+/* 오늘 골드박스 */
+.deal{margin-top:14px}
+.d-head{padding:14px;background:var(--go)}
+.d-head p{margin:2px 0 0;font-size:14px}
+.v-foot .buy{font-weight:700;color:var(--ink)}
+
+/* 퀴즈와 뽑기 */
+.dare{margin:0 0 12px;color:var(--sub)}
+.quiz,.draw{text-align:center;padding:22px 16px}
+.quiz .q-n{margin:0;color:var(--go);font-weight:700}
+.q-t{margin:6px 0 0;font-size:24px;line-height:1.35;font-weight:800}
+.seek .q-s{margin:6px 0 0;color:#c6cbd5}
+.q-b{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.q-b button,.q-go,.draw .go{min-height:56px;border:0;border-radius:14px;background:#fff;color:var(--ink);font-size:18px;font-weight:800}
+.q-go,.draw .go{display:flex;align-items:center;justify-content:center;width:100%;margin-top:16px;background:var(--go);text-decoration:none}
+.q-r{display:inline-block;padding:4px 12px;border-radius:8px;font-weight:800}
+.seek .q-r.ok{background:#dff2e9;color:var(--ok)}
+.seek .q-r.no{background:#fbe4e1;color:var(--no)}
+.draw img{width:180px;height:320px;margin:0 auto 12px;object-fit:cover;border-radius:14px;background:#30343e}
+.draw #d-n{margin:4px 0 0;color:#c6cbd5;font-size:14px}
+.draw .go:not([hidden])~p a{color:#c6cbd5;font-size:14px}
+#draw~.q-go{background:#fff}
+#draw[hidden]~.q-go{margin-top:0;background:var(--go)}
 
 /* 다른 영상 찾기 */
 .find{margin-top:32px}
