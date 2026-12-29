@@ -10,7 +10,7 @@
 <meta property="og:title" content="나라별 콘센트 모양과 전압">
 <meta property="og:description" content="일본, 베트남, 태국, 유럽까지 70곳의 콘센트 모양을 그림으로 보여 드려요. 한국 충전기가 그대로 꽂히는지, 어댑터가 필요한지, 전압은 몇 V인지 확인하세요.">
 <meta property="og:image" content="https://buyeverything57-hub.github.io/og-travel.png">
-<link rel="stylesheet" href="style.css?v=da02de31">
+<link rel="stylesheet" href="style.css?v=fa68de3f">
 </head>
 <body>
 <p class="ad"><b>광고</b>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
@@ -102,6 +102,7 @@
 <h2>전압이 다르면 어떻게 하나요?</h2>
 <p>어댑터는 <b>모양만</b> 바꿔 줘요. 충전기나 제품에 <b>100-240V</b>라고 적혀 있으면 전압이 달라도 그대로 써도 돼요. 휴대폰과 노트북 충전기는 대부분 그래요.</p>
 <p>고데기, 드라이기, 전기포트처럼 열을 내는 제품은 <b>220V</b>만 적힌 것이 많아요. 그런 제품은 일본(100V), 미국(120V)에서 힘이 약하거나 켜지지 않을 수 있어요.</p>
+<button class="send" id="send" type="button">같이 가는 사람에게 보내기</button>
 <nav class="lands" aria-label="같이 보면 좋은 쪽">
   <h2>같이 보면 좋은 것</h2>
   <ul>
@@ -145,6 +146,17 @@
     rows.forEach(function (r) { var on = !w || r.dataset.q.replace(/\s+/g, "").toLowerCase().indexOf(w) >= 0; r.hidden = !on; n += on; });
     document.getElementById("none").hidden = n > 0;
     if (w && !told && window.hit) { told = true; hit("plug-search"); }
+  });
+})();
+</script>
+<script>
+(function () {
+  var b = document.getElementById("send"), said = b.textContent;
+  b.addEventListener("click", function () {
+    var link = document.querySelector("link[rel=canonical]").href, data = { title: document.querySelector("h1").textContent, url: link };
+    if (window.hit) hit("share");
+    if (navigator.share) { navigator.share(data).catch(function () {}); return; }
+    navigator.clipboard.writeText(link).then(function () { b.textContent = "주소를 복사했어요"; setTimeout(function () { b.textContent = said; }, 2000); });
   });
 })();
 </script>
