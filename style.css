@@ -68,6 +68,16 @@ h2{margin:0;font-size:20px;line-height:1.35;font-weight:800;letter-spacing:-.01e
 .d-head p{margin:2px 0 0;font-size:14px}
 .v-foot .buy{font-weight:700;color:var(--ink)}
 
+/* 주제별 모음 */
+.picks{margin:0;padding:0;list-style:none}
+.picks li{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:14px;border:1px solid var(--line);border-radius:18px;background:#fff}
+.picks li+li{margin-top:10px}
+.picks img{width:96px;height:171px;object-fit:cover;border-radius:10px;background:#d9dde4}
+.picks li h2{margin:0;font-size:18px}
+.picks li p{margin:6px 0 0;color:var(--sub);font-size:15px}
+.picks .go{margin-top:12px;color:var(--ink);text-decoration:none}
+.picks .see{display:inline-flex;align-items:center;min-height:40px;color:var(--sub);font-size:14px}
+
 /* 퀴즈와 뽑기 */
 .dare{margin:0 0 12px;color:var(--sub)}
 .quiz,.draw{text-align:center;padding:22px 16px}
