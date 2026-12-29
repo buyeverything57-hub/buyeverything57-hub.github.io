@@ -185,3 +185,8 @@ footer p{margin:0 0 6px}
 .carry p{margin:6px 0 0;color:var(--sub);font-size:15px}
 .carry .oxs{display:flex;flex-wrap:wrap;gap:6px 16px;color:var(--ink)}
 .carry p:empty{display:none}
+.dims{display:flex;align-items:center;gap:8px}
+.dims input{min-width:0;flex:1}
+.dims span{margin-top:10px;font-weight:700}
+.carry .v{margin-left:6px;font-size:14px}
+.carry .v[hidden]{display:none}
