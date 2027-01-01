@@ -105,6 +105,8 @@
       : "약 <b>" + wh + "Wh</b>예요. <b>2개까지 들고 탈 수 있어요.</b> 부치는 짐에는 넣지 마세요.";
     if (!told && window.hit) { told = true; hit("battery-calc"); }
   });
+  var asked = new URLSearchParams(location.search).get("m");      // battery.html?m=30000 → 계산이 끝난 채로 연다 (블로그 글에서 잇는다)
+  if (asked) { m.value = asked; m.dispatchEvent(new Event("input")); }
 })();
 </script>
 <script>
